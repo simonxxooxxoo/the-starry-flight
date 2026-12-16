@@ -1,4 +1,4 @@
-import{Ct as e,Sn as t,St as n,X as r,an as i,hn as a,ot as o,tn as s}from"./paletteSnap-qFW8KAVv.js";import{D as c,x as l}from"./Itinerary-CamYQF8z.js";import{a as u,i as d}from"./Waterline-BWUix0OP.js";import{C as f,S as p,x as m}from"./flight-CxD10_Le.js";import{t as h}from"./Ripples-BJ85E6LF.js";var g=p+`
+import{Ct as e,Sn as t,St as n,X as r,an as i,hn as a,ot as o,tn as s}from"./paletteSnap-qFW8KAVv.js";import{D as c,x as l}from"./Itinerary-CamYQF8z.js";import{a as u,i as d}from"./Waterline-BWUix0OP.js";import{C as f,S as p,x as m}from"./flight-DRDo2Psz.js";import{t as h}from"./Ripples-BJ85E6LF.js";var g=p+`
 attribute float dye;
 attribute vec3 layoutUV;
 varying vec3 scan;
